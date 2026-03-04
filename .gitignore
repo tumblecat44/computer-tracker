@@ -1,0 +1,24 @@
+# Build
+.build/
+.swiftpm/
+
+# Database (user data)
+*.db
+*.db-shm
+*.db-wal
+.activity-tracker/
+
+# macOS
+.DS_Store
+
+# IDE
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+
+# Logs
+*.log
+*.err
+
+# Claude Code
+.claude/
